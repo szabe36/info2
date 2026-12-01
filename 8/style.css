@@ -1,0 +1,21 @@
+.gyik-lista {
+    width: 600px;
+    margin: 0 auto;
+}
+
+.gyik-kerdes {
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.gyik-elem:first-child .gyik-kerdes {
+    margin-top: 0;
+}
+
+.gyik-valasz {
+    font-size: 15px;
+    color: #495057;
+    margin-top: 0;
+    margin-bottom: 0;
+}
